@@ -1,0 +1,6 @@
+{
+  "name": "Buu-Economic",
+  "description": "Hệ thống dashboard phân tích kinh tế vĩ mô tích hợp và cấu trúc thị trường Việt Nam dành cho Nguyễn Quang Bửu",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
